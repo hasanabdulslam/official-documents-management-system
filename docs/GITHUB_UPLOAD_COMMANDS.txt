@@ -1,0 +1,14 @@
+cd ~/Downloads
+unzip official-documents-management-system-github-ready.zip
+cd official-documents-management-system-github-ready
+rm -rf .git
+git init
+git add .
+git commit -m "Initial commit - Official Documents Management System"
+git branch -M main
+git remote add origin https://github.com/hasanabdulslam/official-documents-management-system.git
+printf "host=github.com
+protocol=https
+
+" | git credential-osxkeychain erase
+git push -u origin main
